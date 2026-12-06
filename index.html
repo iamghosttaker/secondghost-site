@@ -3,70 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SecondGhost Studios</title>
-<meta name="description" content="SecondGhost Studios is an independent game studio. Currently making Worldbearer: A History Sandbox.">
+<title>SecondGhost</title>
 <link rel="icon" type="image/png" href="favicon.png">
 <style>
-@font-face{font-family:"Space Grotesk";font-weight:400;src:url(space-grotesk-latin-400-normal.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Space Grotesk";font-weight:500;src:url(space-grotesk-latin-500-normal.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Space Grotesk";font-weight:700;src:url(space-grotesk-latin-700-normal.woff2) format("woff2");font-display:swap}
-@font-face{font-family:"Cinzel";font-weight:500;src:url(cinzel-latin-500-normal.woff2) format("woff2");font-display:swap}
-@font-face{font-family:"Cinzel";font-weight:700;src:url(cinzel-latin-700-normal.woff2) format("woff2");font-display:swap}
-:root{--bg:#141414;--ink:#F2F0EA;--dim:#9a978f;--line:#2a2a2a;--gold:#E9D9B4;--navy:#0F1B2D}
-*{box-sizing:border-box;margin:0;padding:0}
-html,body{background:var(--bg);color:var(--ink);font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.6}
-a{color:inherit}
-.wrap{max-width:960px;margin:0 auto;padding:0 24px}
-header{padding:28px 0;display:flex;align-items:center;gap:14px}
-header img{width:44px;height:44px}
-.brand b{display:block;font-weight:700;font-size:20px;letter-spacing:-.02em;line-height:1.1}
-.brand span{display:block;font-weight:500;font-size:10px;letter-spacing:.42em;color:var(--dim)}
-.hero{padding:72px 0 88px;border-bottom:1px solid var(--line)}
-.hero h1{font-size:clamp(34px,6vw,58px);font-weight:700;letter-spacing:-.03em;line-height:1.05;max-width:14ch}
-.hero p{margin-top:20px;color:var(--dim);font-size:18px;max-width:46ch}
-.game{margin:72px 0;display:grid;grid-template-columns:240px 1fr;gap:40px;align-items:start}
-.game .cover{width:100%;border-radius:6px;display:block;box-shadow:0 10px 40px rgba(0,0,0,.5)}
-.game h2{font-family:"Cinzel",serif;font-weight:700;font-size:34px;color:var(--gold);letter-spacing:.04em;line-height:1.1}
-.game .sub{font-family:"Cinzel",serif;font-weight:500;font-size:13px;letter-spacing:.3em;color:var(--gold);opacity:.8;margin-top:6px}
-.game p{margin-top:18px;color:#cfccc4}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.tags span{font-size:12px;border:1px solid var(--line);padding:3px 10px;border-radius:99px;color:var(--dim)}
-.btn{display:inline-block;margin-top:24px;padding:10px 18px;border:1px solid var(--gold);color:var(--gold);text-decoration:none;border-radius:4px;font-weight:500}
-.btn:hover{background:var(--gold);color:var(--navy)}
-.shot{width:100%;border-radius:6px;display:block;margin-bottom:72px;border:1px solid var(--line)}
-footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--dim);font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
-@media (max-width:680px){.game{grid-template-columns:1fr}.game .cover{max-width:240px}}
+html,body{margin:0;height:100%;background:#141414;color:#F2F0EA;font-family:"Space Grotesk",system-ui,sans-serif}
+main{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:18px;padding:24px;box-sizing:border-box}
+img{width:120px;height:120px}
+b{font-size:34px;font-weight:700;letter-spacing:-.02em;line-height:1}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <img src="ghosts.svg" alt="">
-    <div class="brand"><b>SecondGhost</b><span>STUDIOS</span></div>
-  </header>
-
-  <section class="hero">
-    <h1>Small studio. Big maps.</h1>
-    <p>SecondGhost Studios is an independent game studio from Germany, currently building its first game.</p>
-  </section>
-
-  <section class="game">
-    <img class="cover" src="worldbearer_cover.jpg" alt="Worldbearer: A History Sandbox cover">
-    <div>
-      <h2>WORLDBEARER</h2>
-      <div class="sub">A HISTORY SANDBOX</div>
-      <p>The world rests on your shoulders. Lead any nation through history in a grand strategy game that's easy to learn, but leaves the outcome entirely up to you.</p>
-      <div class="tags"><span>Grand Strategy</span><span>History</span><span>Singleplayer</span><span>Windows</span><span>In development</span></div>
-      <a class="btn" href="https://www.indiedb.com/games/worldbearer-a-history-sandbox">Follow on IndieDB</a>
-    </div>
-  </section>
-
-  <img class="shot" src="worldbearer_1914.jpg" alt="Worldbearer screenshot: Europe in 1914">
-
-  <footer>
-    <span>© 2026 SecondGhost Studios</span>
-    <span><a href="https://www.indiedb.com/games/worldbearer-a-history-sandbox">IndieDB</a></span>
-  </footer>
-</div>
+<main>
+  <img src="ghosts.svg" alt="">
+  <b>SecondGhost</b>
+</main>
 </body>
 </html>
